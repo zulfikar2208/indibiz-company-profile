@@ -32,7 +32,6 @@ export const packages = [
   {
     id: 'basic',
     name: 'Paket Basic',
-    ratio: 'Rasio 1:2',
     summary: 'Internet bisnis unlimited tanpa FUP dengan rasio kecepatan 1:2 untuk operasional kantor, UMKM, dan toko.',
     rows: [
       { speed: '50 Mbps', promo: 'Rp320.000', normal: 'Rp387.000' },
@@ -340,7 +339,6 @@ export const pricingTabs = [
   {
     id: 'basic-promo',
     label: 'Paket Basic Promo',
-    ratio: 'Rasio 1:2 • Promo',
     isPromo: true,
     description: 'Internet bisnis ekonomis dengan rasio kecepatan 1:2, cocok untuk kantor kecil, toko, kasir online, dan UMKM.',
     features: [
