@@ -226,7 +226,7 @@ export const solutionShowcase = [
       '200 Mbps: Rp675.000 promo (normal Rp877.000)',
       '300 Mbps: Rp950.000 promo (normal Rp1.257.000)',
     ],
-    widget: { label: 'Paket Basic (1:2)', status: 'Promo', metrics: [['Mulai dari', 'Rp320.000'], ['Bandwidth', '50–300 Mbps']] },
+    widget: { label: 'Paket Basic', status: 'Promo', metrics: [['Mulai dari', 'Rp320.000'], ['Bandwidth', '50–300 Mbps']] },
     imageKey: 'business',
     imageAlt: 'Ruang kerja kantor modern dengan perangkat digital dan koneksi internet bisnis Indibiz',
     theme: {
@@ -358,7 +358,6 @@ export const pricingTabs = [
   {
     id: 'basic',
     label: 'Paket Basic',
-    ratio: 'Rasio 1:2 • Normal',
     isPromo: false,
     description: 'Internet bisnis ekonomis dengan rasio kecepatan 1:2 untuk kebutuhan operasional rutin kantor dan usaha.',
     features: [
