@@ -1,4 +1,4 @@
-import { Wifi, Gauge, Infinity as InfinityIcon, Network, Building2, FileText } from 'lucide-react';
+import { Gauge, Infinity as InfinityIcon, Network, Building2, FileText } from 'lucide-react';
 
 // Sumber konten utama: https://daftarindihome.co.id/indibiz-telkom/
 // Harga, promo, dan ketersediaan layanan dapat berubah sesuai wilayah & kebijakan; konfirmasi kembali sebelum berlangganan.
@@ -13,7 +13,7 @@ export const nav = [
 
 export const stats = [
   { value: 300, suffix: ' Mbps', label: 'Pilihan Bandwidth Maksimal (50–300 Mbps)' },
-  { value: 2, suffix: ' Rasio', label: 'Pilihan Rasio Kecepatan (1:1 & 1:2)' },
+  { value: 2, suffix: ' Rasio', label: 'Pilihan Rasio Kecepatan (1:1)' },
   { value: 12, suffix: ' Bln', label: 'Masa Kontrak Berlangganan Minimal' },
   { value: 150, suffix: ' rb', label: 'Biaya Pemasangan Promo (Normal Rp500.000)' },
 ];
@@ -79,17 +79,17 @@ export const terms = [
 
 export const services = [
   {
-    icon: Wifi,
-    title: 'Internet Bisnis Basic',
-    text: 'Paket internet bisnis rasio 1:2 dengan pilihan kecepatan 50 Mbps hingga 300 Mbps. Promo mulai Rp320.000/bulan (normal Rp387.000).',
-    tech: ['Rasio 1:2', '50–300 Mbps', 'Tanpa FUP'],
+    icon: Gauge,
+    title: 'Internet Bisnis Rasio 1:1',
+    text: 'Paket Bisnis dengan rasio kecepatan simetris 1:1 dari 50 Mbps hingga 300 Mbps. Promo mulai Rp355.000/bulan (normal Rp439.000).',
+    tech: ['Rasio 1:1', '50–300 Mbps', 'Tanpa FUP'],
     points: [
-      '50 Mbps: Rp320.000 promo (normal Rp387.000)',
-      '75 Mbps: Rp365.000 promo (normal Rp447.000)',
-      '100 Mbps: Rp440.000 promo (normal Rp557.000)',
-      '150 Mbps: Rp540.000 promo (normal Rp697.000)',
-      '200 Mbps: Rp675.000 promo (normal Rp877.000)',
-      '300 Mbps: Rp950.000 promo (normal Rp1.257.000)',
+      '50 Mbps: Rp355.000 promo (normal Rp439.000)',
+      '75 Mbps: Rp415.000 promo (normal Rp519.000)',
+      '100 Mbps: Rp535.000 promo (normal Rp669.000)',
+      '150 Mbps: Rp620.000 promo (normal Rp819.000)',
+      '200 Mbps: Rp790.000 promo (normal Rp1.049.000)',
+      '300 Mbps: Rp1.130.000 promo (normal Rp1.499.000)',
     ],
   },
   {
@@ -112,20 +112,6 @@ export const services = [
       'Pengecekan ketersediaan jaringan berdasarkan alamat lokasi',
       'Pemasangan perangkat oleh teknisi setelah registrasi disetujui',
       'Biaya pemasangan promo Rp150.000 (normal Rp500.000)',
-    ],
-  },
-  {
-    icon: Gauge,
-    title: 'Internet Bisnis Rasio 1:1',
-    text: 'Paket Bisnis dengan rasio kecepatan simetris 1:1 dari 50 Mbps hingga 300 Mbps. Promo mulai Rp355.000/bulan (normal Rp439.000).',
-    tech: ['Rasio 1:1', '50–300 Mbps', 'Tanpa FUP'],
-    points: [
-      '50 Mbps: Rp355.000 promo (normal Rp439.000)',
-      '75 Mbps: Rp415.000 promo (normal Rp519.000)',
-      '100 Mbps: Rp535.000 promo (normal Rp669.000)',
-      '150 Mbps: Rp620.000 promo (normal Rp819.000)',
-      '200 Mbps: Rp790.000 promo (normal Rp1.049.000)',
-      '300 Mbps: Rp1.130.000 promo (normal Rp1.499.000)',
     ],
   },
   {
@@ -359,8 +345,8 @@ export const pricingTabs = [
     description: 'Netmonk digunakan untuk monitoring jaringan, sehingga apabila usaha memiliki beberapa cabang atau owner tidak standby di tempat, jaringan internet tetap bisa dipantau dari jarak jauh melalui aplikasi Netmonk.',
     features: [
       'Paket Bisnis',
-      'Termasuk Netmonk HI',
-      'Kecepatan hingga 300 Mbps',
+      'Tersedia Dashboard Monitoring Jaringan',
+      'Harga Biaya Pasang Rp150.000',
     ],
     plans: [
       { id: 'bisnis-netmonk-50', speed: '50', unit: 'Mbps', price: 'Rp461.100', popular: false },
@@ -419,8 +405,8 @@ export const pricingTabs = [
     description: 'Antares memungkinkan CCTV dipantau secara aktif dari jarak jauh dan secara garis besar sudah termasuk bundling dengan perangkat IP Camera.',
     features: [
       'HSI Unlimited Bisnis',
-      'Termasuk Antares Eazy',
-      'Kecepatan hingga 300 Mbps',
+      'Tersedia Dasboard + Unit IP Camera',
+      'Biaya Pasang 150.000',
     ],
     plans: [
       { id: 'antares-eazy-50', speed: '50', unit: 'Mbps', price: 'Rp474.000', popular: false },

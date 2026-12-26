@@ -1,10 +1,10 @@
 import { ArrowDown, ArrowUpRight, Building2, Store, Briefcase, Globe } from 'lucide-react';
 
 const sites = [
-  { icon: Building2, label: 'Kantor', x: 14, y: 22, path: 'M140 110 C 280 110, 330 210, 500 210' },
-  { icon: Store, label: 'Toko & UMKM', x: 14, y: 78, path: 'M140 328 C 280 328, 330 210, 500 210' },
-  { icon: Globe, label: 'Cloud & Web', x: 86, y: 22, path: 'M860 110 C 720 110, 670 210, 500 210' },
-  { icon: Briefcase, label: 'Perusahaan', x: 86, y: 78, path: 'M860 328 C 720 328, 670 210, 500 210' },
+  { icon: Building2, label: 'Perkantoran', x: 14, y: 22, path: 'M140 110 C 280 110, 330 210, 500 210' },
+  { icon: Store, label: 'Ruko & UMKM', x: 14, y: 78, path: 'M140 328 C 280 328, 330 210, 500 210' },
+  { icon: Globe, label: 'Online Shop', x: 86, y: 22, path: 'M860 110 C 720 110, 670 210, 500 210' },
+  { icon: Briefcase, label: 'HORECA', x: 86, y: 78, path: 'M860 328 C 720 328, 670 210, 500 210' },
 ];
 
 export default function Hero() {
@@ -39,7 +39,7 @@ export default function Hero() {
             </div>
           ))}
           <div className="panel">
-            <div className="panel__head"><strong>Internet Bisnis</strong><span className="live">Fiber Optic</span></div>
+            <div className="panel__head"><strong>Internet Bisnis</strong><span className="live">100% Fiber Optic</span></div>
             <div className="panel__bars">
               {[42, 58, 49, 70, 62, 84, 66, 90, 74, 95, 80, 88].map((h, i) => (
                 <i key={i} style={{ '--h': `${h}%`, animationDelay: `${i * -0.23}s` }} />
@@ -47,7 +47,7 @@ export default function Hero() {
             </div>
             <dl>
               <div><dt>Rasio</dt><dd>1:1</dd></div>
-              <div><dt>Kuota</dt><dd>100% Fiber Optic</dd></div>
+              <div><dt>Kuota</dt><dd>Non FUP</dd></div>
             </dl>
             <small>Tampilan ilustrasi</small>
           </div>
