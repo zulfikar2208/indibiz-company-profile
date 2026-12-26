@@ -42,7 +42,7 @@ export default function Contact({ selectedPackage }) {
       <div className="wrap footer">
         <Logo />
         <nav aria-label="Navigasi footer">{nav.map((n) => <a key={n.id} href={`#${n.id}`}>{n.label}</a>)}</nav>
-        <small>© {new Date().getFullYear()} Indibiz. Informasi mengacu pada sumber referensi; harga &amp; promo dapat berubah sesuai wilayah dan kebijakan.</small>
+        <small>© {new Date().getFullYear()} Indibiz. harga &amp; promo dapat berubah sesuai wilayah dan kebijakan.</small>
       </div>
       <div className="wordmark" aria-hidden="true">indibiz</div>
     </footer>
