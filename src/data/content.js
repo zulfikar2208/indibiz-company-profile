@@ -432,31 +432,11 @@ export const pricingTabs = [
     ],
   },
   {
-    id: 'basic-oca',
-    label: 'Paket Basic + OCA Breach Checker',
-    isPromo: false,
-    isBundled: true,
-    description: 'Paket Basic yang dilengkapi OCA Breach Checker.',
-    features: [
-      'Paket Basic',
-      'OCA Breach Checker',
-      'Integrasi keamanan email agar tidak terblokir',
-    ],
-    plans: [
-      { id: 'basic-oca-50', speed: '50', unit: 'Mbps', price: 'Rp390.500', popular: false },
-      { id: 'basic-oca-75', speed: '75', unit: 'Mbps', price: 'Rp443.000', popular: false },
-      { id: 'basic-oca-100', speed: '100', unit: 'Mbps', price: 'Rp530.500', popular: false },
-      { id: 'basic-oca-150', speed: '150', unit: 'Mbps', price: 'Rp645.500', popular: false },
-      { id: 'basic-oca-200', speed: '200', unit: 'Mbps', price: 'Rp780.500', popular: false },
-      { id: 'basic-oca-300', speed: '300', unit: 'Mbps', price: 'Rp1.050.500', popular: false },
-    ],
-  },
-  {
     id: 'bisnis-oca',
     label: 'Paket Bisnis + OCA Breach Checker',
     isPromo: false,
     isBundled: true,
-    description: 'Paket Bisnis yang dilengkapi OCA Breach Checker.',
+    description: 'OCA Breach Checker memberikan manfaat berupa integrasi keamanan email, sehingga pengguna akan mendapatkan notifikasi apabila email mengalami peretasan serta pemberitahuan jika email yang terintegrasi pernah mengalami kebocoran data.',
     features: [
       'Paket Bisnis',
       'OCA Breach Checker',

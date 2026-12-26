@@ -47,7 +47,7 @@
 .pricing__tabs {
   position: relative;
   display: grid;
-  grid-template-columns: repeat(7, 1fr);
+  grid-template-columns: repeat(6, 1fr);
   width: min(860px, 100%);
   padding: 5px;
   border-radius: 10px;
@@ -60,7 +60,7 @@
   top: 5px;
   bottom: 5px;
   left: 5px;
-  width: calc((100% - 10px) / 7);
+  width: calc((100% - 10px) / 6);
   border-radius: 6px;
   background: var(--navy);
   transition: transform .35s var(--ease);
@@ -455,7 +455,7 @@
       "bisnis-promo bisnis"
       "bisnis-pijar bisnis-netmonk"
       "antares-eazy antares-eazy"
-      "basic-oca bisnis-oca";
+      "bisnis-oca bisnis-oca";
   }
 
   #tab-bisnis-promo {
@@ -480,12 +480,10 @@
     justify-self: center;
   }
 
-  #tab-basic-oca {
-    grid-area: basic-oca;
-  }
-
   #tab-bisnis-oca {
     grid-area: bisnis-oca;
+    width: calc(50% - 3px);
+    justify-self: center;
   }
 
   .pricing__tab {
