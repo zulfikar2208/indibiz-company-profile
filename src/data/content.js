@@ -8,7 +8,6 @@ export const nav = [
   { id: 'home', label: 'Home' },
   { id: 'about', label: 'About' },
   { id: 'services', label: 'Services' },
-  { id: 'solutions', label: 'Solutions' },
   { id: 'contact', label: 'Contact' },
 ];
 
@@ -206,8 +205,7 @@ export const faqs = [
   },
   {
     q: 'Apa perbedaan paket Basic dan Bisnis?',
-    a: 'Paket Basic menggunakan rasio kecepatan 1:2 (promo Rp320.000–Rp950.000/bulan), sedangkan Paket Bisnis menggunakan rasio kecepatan 1:1 (promo Rp355.000–Rp1.130.000/bulan). Keduanya unlimited tanpa FUP dengan pilihan 50 Mbps hingga 300 Mbps.',
-  },
+    a: 'Paket Basic menggunakan rasio kecepatan 1:2 dengan kebijakan FUP, sehingga cocok untuk kebutuhan internet skala kecil hingga menengah. Sementara itu, Paket Bisnis menggunakan rasio simetris 1:1, unlimited tanpa FUP, dan layanan semi-dedicated yang dirancang untuk mendukung kebutuhan operasional bisnis berskala besar.'  },
 ];
 
 export const solutionShowcase = [
@@ -337,41 +335,43 @@ export const solutionShowcase = [
 
 export const pricingTabs = [
   {
-    id: 'basic-promo',
-    label: 'Paket Basic Promo',
-    isPromo: true,
-    description: 'Internet bisnis ekonomis dengan rasio kecepatan 1:2, cocok untuk kantor kecil, toko, kasir online, dan UMKM.',
+    id: 'bisnis-pijar',
+    label: 'Paket Bisnis + Pijar Sekolah',
+    isPromo: false,
+    isBundled: true,
+    description: 'Paket internet bisnis yang dilengkapi Pijar Sekolah untuk mendukung pembelajaran dan pengelolaan sekolah.',
     features: [
-      'Unlimited tanpa FUP',
-      'Rasio Kecepatan 1:2',
-      'Biaya Pasang Rp150.000',
+      'Belajar Interaktif & Modern',
+      'Konektivitas Andal & Terintegrasi',
+      'Manajemen Sekolah Efisien',
     ],
     plans: [
-      { id: 'basic-promo-50', speed: '50', unit: 'Mbps', normal: 'Rp387.000', price: 'Rp320.000', savings: 'Hemat Rp67.000', popular: false },
-      { id: 'basic-promo-75', speed: '75', unit: 'Mbps', normal: 'Rp447.000', price: 'Rp365.000', savings: 'Hemat Rp82.000', popular: false },
-      { id: 'basic-promo-100', speed: '100', unit: 'Mbps', normal: 'Rp557.000', price: 'Rp440.000', savings: 'Hemat Rp117.000', popular: true },
-      { id: 'basic-promo-150', speed: '150', unit: 'Mbps', normal: 'Rp697.000', price: 'Rp540.000', savings: 'Hemat Rp157.000', popular: false },
-      { id: 'basic-promo-200', speed: '200', unit: 'Mbps', normal: 'Rp877.000', price: 'Rp675.000', savings: 'Hemat Rp202.000', popular: false },
-      { id: 'basic-promo-300', speed: '300', unit: 'Mbps', normal: 'Rp1.257.000', price: 'Rp950.000', savings: 'Hemat Rp307.000', popular: false },
+      { id: 'bisnis-pijar-50', speed: '50', unit: 'Mbps', price: 'Rp960.000', popular: false },
+      { id: 'bisnis-pijar-75', speed: '75', unit: 'Mbps', price: 'Rp1.027.500', popular: false },
+      { id: 'bisnis-pijar-100', speed: '100', unit: 'Mbps', price: 'Rp1.160.000', popular: false },
+      { id: 'bisnis-pijar-150', speed: '150', unit: 'Mbps', price: 'Rp1.260.000', popular: false },
+      { id: 'bisnis-pijar-200', speed: '200', unit: 'Mbps', price: 'Rp1.445.000', popular: false },
+      { id: 'bisnis-pijar-300', speed: '300', unit: 'Mbps', price: 'Rp1.775.000', popular: false },
     ],
   },
   {
-    id: 'basic',
-    label: 'Paket Basic',
+    id: 'bisnis-netmonk',
+    label: 'Paket Bisnis + Netmonk HI',
     isPromo: false,
-    description: 'Internet bisnis ekonomis dengan rasio kecepatan 1:2 untuk kebutuhan operasional rutin kantor dan usaha.',
+    isBundled: true,
+    description: 'Paket internet bisnis yang dilengkapi layanan Netmonk HI.',
     features: [
-      'Unlimited tanpa FUP',
-      'Rasio Kecepatan 1:2',
-      'Biaya Pasang Rp150.000',
+      'Paket Bisnis',
+      'Termasuk Netmonk HI',
+      'Kecepatan hingga 300 Mbps',
     ],
     plans: [
-      { id: 'basic-50', speed: '50', unit: 'Mbps', price: 'Rp387.000', popular: false },
-      { id: 'basic-75', speed: '75', unit: 'Mbps', price: 'Rp447.000', popular: false },
-      { id: 'basic-100', speed: '100', unit: 'Mbps', price: 'Rp557.000', popular: true },
-      { id: 'basic-150', speed: '150', unit: 'Mbps', price: 'Rp697.000', popular: false },
-      { id: 'basic-200', speed: '200', unit: 'Mbps', price: 'Rp877.000', popular: false },
-      { id: 'basic-300', speed: '300', unit: 'Mbps', price: 'Rp1.257.000', popular: false },
+      { id: 'bisnis-netmonk-50', speed: '50', unit: 'Mbps', price: 'Rp461.100', popular: false },
+      { id: 'bisnis-netmonk-75', speed: '75', unit: 'Mbps', price: 'Rp528.600', popular: false },
+      { id: 'bisnis-netmonk-100', speed: '100', unit: 'Mbps', price: 'Rp661.100', popular: false },
+      { id: 'bisnis-netmonk-150', speed: '150', unit: 'Mbps', price: 'Rp761.100', popular: false },
+      { id: 'bisnis-netmonk-200', speed: '200', unit: 'Mbps', price: 'Rp946.100', popular: false },
+      { id: 'bisnis-netmonk-300', speed: '300', unit: 'Mbps', price: 'Rp1.276.100', popular: false },
     ],
   },
   {
@@ -414,6 +414,26 @@ export const pricingTabs = [
       { id: 'bisnis-300', speed: '300', unit: 'Mbps', price: 'Rp1.499.000', popular: false },
     ],
   },
+  {
+    id: 'antares-eazy',
+    label: 'Paket HSI Unlimited Bisnis + Antares Eazy',
+    isPromo: false,
+    isBundled: true,
+    description: 'Paket HSI Unlimited Bisnis yang dilengkapi Antares Eazy.',
+    features: [
+      'HSI Unlimited Bisnis',
+      'Termasuk Antares Eazy',
+      'Kecepatan hingga 300 Mbps',
+    ],
+    plans: [
+      { id: 'antares-eazy-50', speed: '50', unit: 'Mbps', price: 'Rp474.000', popular: false },
+      { id: 'antares-eazy-75', speed: '75', unit: 'Mbps', price: 'Rp554.000', popular: false },
+      { id: 'antares-eazy-100', speed: '100', unit: 'Mbps', price: 'Rp704.000', popular: false },
+      { id: 'antares-eazy-150', speed: '150', unit: 'Mbps', price: 'Rp854.000', popular: false },
+      { id: 'antares-eazy-200', speed: '200', unit: 'Mbps', price: 'Rp1.084.000', popular: false },
+      { id: 'antares-eazy-300', speed: '300', unit: 'Mbps', price: 'Rp1.534.000', popular: false },
+    ],
+  },
 ];
 
 export const installationFee = {
@@ -432,5 +452,5 @@ export const pricingNotes = [
 ];
 
 export const packageOptions = pricingTabs.flatMap((tab) =>
-  tab.plans.map((p) => `${tab.label} ${p.speed} ${p.unit} — ${p.price}${tab.isPromo ? ' (promo)' : ' (normal)'}`),
+  tab.plans.map((p) => `${tab.label} ${p.speed} ${p.unit} — ${p.price}${tab.isBundled ? '' : tab.isPromo ? ' (promo)' : ' (normal)'}`),
 );

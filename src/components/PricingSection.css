@@ -47,7 +47,7 @@
 .pricing__tabs {
   position: relative;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   width: min(860px, 100%);
   padding: 5px;
   border-radius: 10px;
@@ -60,7 +60,7 @@
   top: 5px;
   bottom: 5px;
   left: 5px;
-  width: calc((100% - 10px) / 4);
+  width: calc((100% - 10px) / 5);
   border-radius: 6px;
   background: var(--navy);
   transition: transform .35s var(--ease);
@@ -451,6 +451,32 @@
   .pricing__tabs {
     border-radius: 10px;
     padding: 5px;
+    grid-template-areas:
+      "bisnis-promo bisnis"
+      "bisnis-pijar bisnis-netmonk"
+      "antares-eazy antares-eazy";
+  }
+
+  #tab-bisnis-promo {
+    grid-area: bisnis-promo;
+  }
+
+  #tab-bisnis {
+    grid-area: bisnis;
+  }
+
+  #tab-bisnis-pijar {
+    grid-area: bisnis-pijar;
+  }
+
+  #tab-bisnis-netmonk {
+    grid-area: bisnis-netmonk;
+  }
+
+  #tab-antares-eazy {
+    grid-area: antares-eazy;
+    width: calc(50% - 3px);
+    justify-self: center;
   }
 
   .pricing__tab {

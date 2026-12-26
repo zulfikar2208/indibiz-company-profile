@@ -8,7 +8,6 @@ import Stats, { formatStat } from './components/Stats.jsx';
 import Partners from './components/Partners.jsx';
 import Services from './components/Services.jsx';
 import PricingSection from './components/PricingSection.jsx';
-import SolutionsStack from './components/SolutionsStack.jsx';
 import Process from './components/Process.jsx';
 import Testimonials from './components/Testimonials.jsx';
 import Faq from './components/Faq.jsx';
@@ -215,7 +214,6 @@ export default function App() {
         <Partners />
         <Services />
         <PricingSection onSelectPackage={setSelectedPackage} />
-        <SolutionsStack />
         <Process />
         <Testimonials />
         <Faq />

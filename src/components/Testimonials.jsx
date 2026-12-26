@@ -21,7 +21,6 @@ export default function Testimonials() {
         <div className="quotes__nav">
           <button onClick={() => go(-1)} aria-label="Testimoni sebelumnya"><ArrowLeft /></button>
           <button onClick={() => go(1)} aria-label="Testimoni berikutnya"><ArrowRight /></button>
-          <small>Konten testimoni dari sumber referensi daftarindihome.co.id/indibiz-telkom/ (bukan klaim yang diverifikasi secara independen).</small>
         </div>
       </div>
     </section>

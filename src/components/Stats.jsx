@@ -7,7 +7,7 @@ export default function Stats() {
   return (
     <section id="about" className="section about">
       <div className="wrap">
-        <p className="about__lead reveal">Indibiz adalah layanan konektivitas internet bisnis dari Telkom Indonesia yang mendukung operasional kantor, UMKM, toko, dan perusahaan melalui aktivitas digital serta pilihan paket sesuai skala usaha.</p>
+        <p className="about__lead reveal"></p>
         <dl className="stats">
           {stats.map((s) => (
             <div className="stat reveal" key={s.label}>

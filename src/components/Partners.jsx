@@ -14,7 +14,7 @@ export default function Partners() {
   );
   return (
     <section className="partners" aria-labelledby="partners-title">
-      <h2 id="partners-title" className="wrap">Keunggulan Indibiz untuk operasional bisnis</h2>
+      <h2 id="partners-title" className="wrap"></h2>
       <div className="marquee"><div className="marquee__track">{row(false)}{row(true)}</div></div>
     </section>
   );

@@ -102,7 +102,8 @@ export default function PricingSection({ onSelectPackage }) {
 
   const handleChoosePlan = (plan) => {
     setSelectedPlanId(plan.id);
-    const optionValue = `${currentTab.label} ${plan.speed} ${plan.unit} — ${plan.price}${currentTab.isPromo ? ' (promo)' : ' (normal)'}`;
+    const priceType = currentTab.isBundled ? '' : currentTab.isPromo ? ' (promo)' : ' (normal)';
+    const optionValue = `${currentTab.label} ${plan.speed} ${plan.unit} — ${plan.price}${priceType}`;
     onSelectPackage?.(optionValue);
   };
 
@@ -183,7 +184,7 @@ export default function PricingSection({ onSelectPackage }) {
                       </span>
                       {plan.savings && <span className="price-card__save">{plan.savings}</span>}
                     </div>
-                  ) : (
+                  ) : !currentTab.isBundled && (
                     <span className="price-card__normal-label">Tarif normal</span>
                   )}
                   <div className="price-card__promo">
@@ -239,7 +240,7 @@ export default function PricingSection({ onSelectPackage }) {
               ))}
             </ul>
             <p className="pricing__source">
-              Sumber referensi harga: <a href={SOURCE_URL} target="_blank" rel="noopener noreferrer">{SOURCE_URL}</a>. Harga, promo, dan ketersediaan perlu dikonfirmasi kembali sebelum pendaftaran.
+               Harga, promo, dan ketersediaan perlu dikonfirmasi kembali sebelum pendaftaran.
             </p>
           </div>
         </div>

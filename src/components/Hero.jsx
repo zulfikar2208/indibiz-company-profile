@@ -12,12 +12,12 @@ export default function Hero() {
     <section id="home" className="hero">
       <div className="wrap">
         <h1 className="hero__title">
-          {'Solusi Internet Bisnis untuk Masa Depan yang Lebih Terhubung.'.split(' ').map((w, i) => (
+          {'Internet Bisnis untuk Menunjang Perkembangan Bisnis Anda! '.split(' ').map((w, i) => (
             <span className="word" key={i}><span>{w}</span>{' '}</span>
           ))}
         </h1>
         <div className="hero__foot">
-          <p>Indibiz menghadirkan solusi konektivitas internet bisnis dari Telkom Indonesia untuk mendukung produktivitas kantor, UMKM, toko, dan perusahaan.</p>
+          <p>Solusi digital yang didukung dengan konektivitas stabil guna menunjang perkembangan bisnis dari sektor UMKM hingga Corporate dengan kebutuhan skala besar.</p>
           <div className="actions">
             <a href="#packages" className="btn btn--primary">Lihat Paket Internet <ArrowDown size={18} /></a>
             <a href="#contact" className="btn btn--ghost">Konsultasi Sekarang <ArrowUpRight size={18} /></a>
@@ -46,8 +46,8 @@ export default function Hero() {
               ))}
             </div>
             <dl>
-              <div><dt>Rasio</dt><dd>1:1 / 1:2</dd></div>
-              <div><dt>Kuota</dt><dd>Tanpa FUP</dd></div>
+              <div><dt>Rasio</dt><dd>1:1</dd></div>
+              <div><dt>Kuota</dt><dd>100% Fiber Optic</dd></div>
             </dl>
             <small>Tampilan ilustrasi</small>
           </div>

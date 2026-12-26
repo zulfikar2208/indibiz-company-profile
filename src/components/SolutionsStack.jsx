@@ -246,7 +246,6 @@ export default function SolutionsStack() {
           ))}
         </div>
 
-        <p className="stack__note">Informasi mengacu pada sumber referensi daftarindihome.co.id/indibiz-telkom/. Harga, promo, dan ketersediaan paket dapat berubah sesuai wilayah dan kebijakan.</p>
       </div>
 
       <dialog
