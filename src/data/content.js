@@ -13,7 +13,7 @@ export const nav = [
 
 export const stats = [
   { value: 300, suffix: ' Mbps', label: 'Pilihan Bandwidth Maksimal (50–300 Mbps)' },
-  { suffix: 'Estimasi', label: 'Maksimal Pemasangan 3x24 Jam' },
+  { value: 72, suffix: ' Jam', label: 'Estimasi Proses Instalasi 3x24 Jam' },
   { value: 12, suffix: ' Bln', label: 'Masa Kontrak Berlangganan Minimal' },
   { value: 150, suffix: ' rb', label: 'Biaya Pemasangan Promo (Normal Rp500.000)' },
 ];
@@ -115,8 +115,8 @@ export const services = [
   },
   {
     icon: Building2,
-    title: 'Solusi Kantor & Perusahaan',
-    text: 'Mendukung produktivitas kantor, UMKM, toko, rapat daring, akses sistem cloud, dan berbagai aktivitas operasional digital.',
+    title: 'Pelayanan Solutif & Profesional',
+    text: 'Menjaga keamanan dan kelancaran bisnis anda dengan memaksimalkan pelayanan terpercaya',
     tech: ['Kantor', 'UMKM', 'Perusahaan'],
     points: [
       'Pilihan paket fleksibel sesuai skala usaha',
