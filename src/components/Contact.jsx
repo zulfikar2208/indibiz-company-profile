@@ -35,7 +35,6 @@ export default function Contact({ selectedPackage }) {
               <a href="https://www.instagram.com/indibiz.bandungarea" target="_blank" rel="noopener noreferrer">@indibiz.bandungarea</a>
             </li>
             <li><Phone size={20} /> 085111348611 </li>
-            <li><MapPin size={20} /> Jl. Bendungan Jatiluhur No. 17 Lt. 2, Bendungan Hilir, Jakarta Pusat 10210</li>
           </ul>
         </div>
       </div>
