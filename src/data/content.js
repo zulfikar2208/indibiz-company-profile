@@ -13,7 +13,7 @@ export const nav = [
 
 export const stats = [
   { value: 300, suffix: ' Mbps', label: 'Pilihan Bandwidth Maksimal (50–300 Mbps)' },
-  { value: 2, suffix: ' Rasio', label: 'Maksimal Pemasangan 3x24 Jam' },
+  { value: 2, suffix: ' Estimasi Instalasi', label: 'Maksimal Pemasangan 3x24 Jam' },
   { value: 12, suffix: ' Bln', label: 'Masa Kontrak Berlangganan Minimal' },
   { value: 150, suffix: ' rb', label: 'Biaya Pemasangan Promo (Normal Rp500.000)' },
 ];
