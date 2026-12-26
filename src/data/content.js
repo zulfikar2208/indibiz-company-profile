@@ -155,7 +155,7 @@ export const steps = [
   },
   {
     title: 'Pilih Paket',
-    text: 'Pilih paket Basic atau Bisnis sesuai kebutuhan bandwidth dan operasional.',
+    text: 'Pilih paket sesuai kebutuhan bandwidth dan operasional.',
   },
   {
     title: 'Registrasi & Verifikasi',
@@ -189,7 +189,7 @@ export const faqs = [
   },
   {
     q: 'Berapa biaya pemasangan baru Indibiz?',
-    a: 'Berdasarkan sumber referensi, biaya pemasangan normal adalah Rp500.000 dengan biaya pemasangan promo Rp150.000 yang dibayarkan setelah instalasi selesai. Konfirmasi kembali ketersediaan promo sesuai wilayah Anda.',
+    a: 'Biaya pemasangan normal adalah Rp500.000 dengan biaya pemasangan promo Rp150.000 yang dibayarkan setelah instalasi selesai. Konfirmasi kembali ketersediaan promo sesuai wilayah Anda.',
   },
   {
     q: 'Apakah harga paket sudah termasuk PPN?',
@@ -203,9 +203,6 @@ export const faqs = [
     q: 'Berapa lama masa kontrak berlangganan?',
     a: 'Masa kontrak minimal adalah 12 bulan. Penghentian layanan sebelum kontrak berakhir dapat dikenakan denda sesuai ketentuan.',
   },
-  {
-    q: 'Apa perbedaan paket Basic dan Bisnis?',
-    a: 'Paket Basic menggunakan rasio kecepatan 1:2 dengan kebijakan FUP, sehingga cocok untuk kebutuhan internet skala kecil hingga menengah. Sementara itu, Paket Bisnis menggunakan rasio simetris 1:1, unlimited tanpa FUP, dan layanan semi-dedicated yang dirancang untuk mendukung kebutuhan operasional bisnis berskala besar.'  },
 ];
 
 export const solutionShowcase = [
@@ -339,7 +336,7 @@ export const pricingTabs = [
     label: 'Paket Bisnis + Pijar Sekolah',
     isPromo: false,
     isBundled: true,
-    description: 'Paket internet bisnis yang dilengkapi Pijar Sekolah untuk mendukung pembelajaran dan pengelolaan sekolah.',
+    description: 'Paket internet bisnis yang dilengkapi Pijar Sekolah untuk mendukung pembelajaran dan pengelolaan data sekolah.',
     features: [
       'Belajar Interaktif & Modern',
       'Konektivitas Andal & Terintegrasi',
@@ -359,7 +356,7 @@ export const pricingTabs = [
     label: 'Paket Bisnis + Netmonk HI',
     isPromo: false,
     isBundled: true,
-    description: 'Paket internet bisnis yang dilengkapi layanan Netmonk HI.',
+    description: 'Netmonk digunakan untuk monitoring jaringan, sehingga apabila usaha memiliki beberapa cabang atau owner tidak standby di tempat, jaringan internet tetap bisa dipantau dari jarak jauh melalui aplikasi Netmonk.',
     features: [
       'Paket Bisnis',
       'Termasuk Netmonk HI',
@@ -416,10 +413,10 @@ export const pricingTabs = [
   },
   {
     id: 'antares-eazy',
-    label: 'Paket HSI Unlimited Bisnis + Antares Eazy',
+    label: 'Paket Bisnis + Antares Eazy',
     isPromo: false,
     isBundled: true,
-    description: 'Paket HSI Unlimited Bisnis yang dilengkapi Antares Eazy.',
+    description: 'Antares memungkinkan CCTV dipantau secara aktif dari jarak jauh dan secara garis besar sudah termasuk bundling dengan perangkat IP Camera.',
     features: [
       'HSI Unlimited Bisnis',
       'Termasuk Antares Eazy',
@@ -432,6 +429,46 @@ export const pricingTabs = [
       { id: 'antares-eazy-150', speed: '150', unit: 'Mbps', price: 'Rp854.000', popular: false },
       { id: 'antares-eazy-200', speed: '200', unit: 'Mbps', price: 'Rp1.084.000', popular: false },
       { id: 'antares-eazy-300', speed: '300', unit: 'Mbps', price: 'Rp1.534.000', popular: false },
+    ],
+  },
+  {
+    id: 'basic-oca',
+    label: 'Paket Basic + OCA Breach Checker',
+    isPromo: false,
+    isBundled: true,
+    description: 'Paket Basic yang dilengkapi OCA Breach Checker.',
+    features: [
+      'Paket Basic',
+      'OCA Breach Checker',
+      'Integrasi keamanan email agar tidak terblokir',
+    ],
+    plans: [
+      { id: 'basic-oca-50', speed: '50', unit: 'Mbps', price: 'Rp390.500', popular: false },
+      { id: 'basic-oca-75', speed: '75', unit: 'Mbps', price: 'Rp443.000', popular: false },
+      { id: 'basic-oca-100', speed: '100', unit: 'Mbps', price: 'Rp530.500', popular: false },
+      { id: 'basic-oca-150', speed: '150', unit: 'Mbps', price: 'Rp645.500', popular: false },
+      { id: 'basic-oca-200', speed: '200', unit: 'Mbps', price: 'Rp780.500', popular: false },
+      { id: 'basic-oca-300', speed: '300', unit: 'Mbps', price: 'Rp1.050.500', popular: false },
+    ],
+  },
+  {
+    id: 'bisnis-oca',
+    label: 'Paket Bisnis + OCA Breach Checker',
+    isPromo: false,
+    isBundled: true,
+    description: 'Paket Bisnis yang dilengkapi OCA Breach Checker.',
+    features: [
+      'Paket Bisnis',
+      'OCA Breach Checker',
+      'Integrasi keamanan email agar tidak terblokir',
+    ],
+    plans: [
+      { id: 'bisnis-oca-50', speed: '50', unit: 'Mbps', price: 'Rp435.500', popular: false },
+      { id: 'bisnis-oca-75', speed: '75', unit: 'Mbps', price: 'Rp503.000', popular: false },
+      { id: 'bisnis-oca-100', speed: '100', unit: 'Mbps', price: 'Rp635.500', popular: false },
+      { id: 'bisnis-oca-150', speed: '150', unit: 'Mbps', price: 'Rp735.500', popular: false },
+      { id: 'bisnis-oca-200', speed: '200', unit: 'Mbps', price: 'Rp920.500', popular: false },
+      { id: 'bisnis-oca-300', speed: '300', unit: 'Mbps', price: 'Rp1.250.500', popular: false },
     ],
   },
 ];
