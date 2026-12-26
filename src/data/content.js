@@ -13,14 +13,13 @@ export const nav = [
 
 export const stats = [
   { value: 300, suffix: ' Mbps', label: 'Pilihan Bandwidth Maksimal (50–300 Mbps)' },
-  { value: 2, suffix: ' Rasio', label: 'Pilihan Rasio Kecepatan (1:1)' },
+  { value: 2, suffix: ' Rasio', label: 'Maksimal Pemasangan 3x24 Jam' },
   { value: 12, suffix: ' Bln', label: 'Masa Kontrak Berlangganan Minimal' },
   { value: 150, suffix: ' rb', label: 'Biaya Pemasangan Promo (Normal Rp500.000)' },
 ];
 
 export const benefits = [
   'Unlimited tanpa FUP',
-  'Pilihan rasio kecepatan 1:1 dan 1:2',
   'Koneksi fiber optik',
   'Tagihan pascabayar',
   'Bandwidth 50 Mbps hingga 300 Mbps',
@@ -344,7 +343,7 @@ export const pricingTabs = [
     isBundled: true,
     description: 'Netmonk digunakan untuk monitoring jaringan, sehingga apabila usaha memiliki beberapa cabang atau owner tidak standby di tempat, jaringan internet tetap bisa dipantau dari jarak jauh melalui aplikasi Netmonk.',
     features: [
-      'Paket Bisnis',
+      'HSI Unlimited Bisnis',
       'Tersedia Dashboard Monitoring Jaringan',
       'Harga Biaya Pasang Rp150.000',
     ],
@@ -364,9 +363,9 @@ export const pricingTabs = [
     isPromo: true,
     description: 'Koneksi simetris 1:1 unlimited tanpa FUP untuk kantor, perusahaan, sistem cloud, dan rapat daring intensif.',
     features: [
-      'Unlimited tanpa FUP',
+      'HSI Unlimited Bisnis',
       'Rasio Kecepatan 1:1',
-      'Biaya Pasang Rp150.000',
+      'Harga Biaya Pasang Rp150.000',
     ],
     plans: [
       { id: 'bisnis-promo-50', speed: '50', unit: 'Mbps', normal: 'Rp439.000', price: 'Rp355.000', savings: 'Hemat Rp84.000', popular: false },
@@ -384,7 +383,7 @@ export const pricingTabs = [
     isPromo: false,
     description: 'Koneksi bisnis simetris 1:1 tanpa FUP dengan tarif normal untuk operasional kantor dan perusahaan.',
     features: [
-      'Unlimited tanpa FUP',
+      'HSI Unlimited Bisnis',
       'Rasio Kecepatan 1:1',
       'Biaya Pasang Rp150.000',
     ],
@@ -424,9 +423,9 @@ export const pricingTabs = [
     isBundled: true,
     description: 'OCA Breach Checker memberikan manfaat berupa integrasi keamanan email, sehingga pengguna akan mendapatkan notifikasi apabila email mengalami peretasan serta pemberitahuan jika email yang terintegrasi pernah mengalami kebocoran data.',
     features: [
-      'Paket Bisnis',
-      'OCA Breach Checker',
+      'HSI Unlimited Bisnis',
       'Integrasi keamanan email agar tidak terblokir',
+      'Harga Biaya Pasang Rp150.000',
     ],
     plans: [
       { id: 'bisnis-oca-50', speed: '50', unit: 'Mbps', price: 'Rp435.500', popular: false },
