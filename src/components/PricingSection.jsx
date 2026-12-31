@@ -164,6 +164,7 @@ export default function PricingSection({ onSelectPackage }) {
               >
                 <div className="price-card__top">
                   <span className="price-card__cat">{currentTab.label}</span>
+                  {plan.speed === '150' && <span className="price-card__badge">Promo</span>}
                 </div>
 
                 <div className="price-card__speed">
@@ -184,7 +185,7 @@ export default function PricingSection({ onSelectPackage }) {
                   )}
                   <div className="price-card__promo">
                     <strong>{plan.price}</strong>
-                    <span>{currentTab.isPromo ? '/ bulan (promo)' : '/ bulan'}</span>
+                    <span>/ bulan</span>
                   </div>
                 </div>
 

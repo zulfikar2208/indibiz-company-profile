@@ -176,8 +176,8 @@
   gap: 5px;
   padding: 4px 10px;
   border-radius: 6px;
-  background: var(--blue);
-  color: var(--white);
+  background: #FFD166;
+  color: #003B57;
   font-size: .72rem;
   font-weight: 600;
   white-space: nowrap;
