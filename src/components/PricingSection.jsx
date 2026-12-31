@@ -160,7 +160,7 @@ export default function PricingSection({ onSelectPackage }) {
             return (
               <article
                 key={plan.id}
-                className={`price-card ${plan.popular ? 'is-popular' : ''} ${isSelected ? 'is-selected' : ''}`}
+                className={`price-card ${plan.speed === '150' ? 'is-promo' : ''} ${isSelected ? 'is-selected' : ''}`}
               >
                 <div className="price-card__top">
                   <span className="price-card__cat">{currentTab.label}</span>
@@ -200,7 +200,7 @@ export default function PricingSection({ onSelectPackage }) {
 
                 <a
                   href="#contact"
-                  className={`btn price-card__btn ${plan.popular || isSelected ? 'btn--primary' : 'price-card__btn--outline'}`}
+                  className={`btn price-card__btn ${isSelected ? 'btn--primary' : 'price-card__btn--outline'}`}
                   onClick={() => handleChoosePlan(plan)}
                 >
                   Pilih Paket <ArrowUpRight size={17} />

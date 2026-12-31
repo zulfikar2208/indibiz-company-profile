@@ -138,14 +138,9 @@
   transform: translateY(-2px);
 }
 
-.price-card.is-popular {
-  border-color: var(--blue);
-  box-shadow: none;
-}
-
-.price-card.is-popular:hover {
-  border-color: var(--blue);
-  box-shadow: 0 8px 22px rgba(0, 90, 130, .08);
+.price-card.is-promo {
+  background: #D7EFF9;
+  border: 2px solid #0089C1;
 }
 
 .price-card.is-selected {
