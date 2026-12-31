@@ -164,11 +164,6 @@ export default function PricingSection({ onSelectPackage }) {
               >
                 <div className="price-card__top">
                   <span className="price-card__cat">{currentTab.label}</span>
-                  {plan.popular && (
-                    <span className="price-card__badge">
-                      <Sparkles size={12} aria-hidden="true" /> Popular Plan
-                    </span>
-                  )}
                 </div>
 
                 <div className="price-card__speed">
