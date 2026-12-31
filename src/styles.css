@@ -179,6 +179,20 @@ footer,
   color: var(--white);
 }
 
+.nav__menu > .btn--primary,
+.hero .actions .btn--ghost {
+  background: #006F9E;
+  border-color: #006F9E;
+  color: var(--white);
+}
+
+.nav__menu > .btn--primary:hover,
+.hero .actions .btn--ghost:hover {
+  background: #005A82;
+  border-color: #005A82;
+  color: var(--white);
+}
+
 /* Navigasi: kapsul mengambang */
 .nav {
   position: fixed;
